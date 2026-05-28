@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu - Dapur Umi Chiro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="index.html" class="navbar-logo">
+        Dapur Umi <span>Chiro</span>
+      </a>
+      <div class="navbar-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">Tentang Kami</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Kontak</a>
+      </div>
+      <div class="navbar-extra">
+        <a href="#" id="search"><i data-feather="search"></i></a>
+        <a href="#" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+
+    <!-- Menu -->
+    <section class="menu">
+      <div class="menu-content">
+        <h1>Menu <span>Kami</span></h1>
+        <p>
+          Nikmati beragam pilihan menu favorit yang diracik dengan bahan
+          berkualitas dan cita rasa istimewa. Dapur Umi menghadirkan berbagai
+          makanan dan minuman lezat yang cocok dinikmati bersama keluarga,
+          teman, maupun sebagai camilan di waktu santai. Setiap menu dibuat
+          dengan penuh ketelitian untuk memberikan kepuasan dan kenikmatan di
+          setiap sajian.
+        </p>
+
+        <!-- Semua card dalam SATU .row -->
+        <div class="row">
+          <div class="menu-card">
+            <img src="img/hotang.png" alt="Hotang" class="menu-card-img" />
+            <h3 class="menu-card-title">- Hotang -</h3>
+            <p class="menu-card-price">IDR 10K & 15K</p>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="img/chickeun rol.png"
+              alt="Chicken Roll"
+              class="menu-card-img"
+            />
+            <h3 class="menu-card-title">- Chicken Roll -</h3>
+            <p class="menu-card-price">IDR 15K & 20K</p>
+          </div>
+
+          <!-- Ganti src dan nama sesuai file foto kamu -->
+          <div class="menu-card">
+            <img src="img/condrog.png" alt="Condrog" class="menu-card-img" />
+            <h3 class="menu-card-title">- Condrog -</h3>
+            <p class="menu-card-price">IDR 15K & 20K</p>
+          </div>
+
+          <div class="menu-card">
+            <img src="img/Mac &cheese.jpg" alt="Mac & Cheese" class="menu-card-img" />
+            <h3 class="menu-card-title">- Mac & Cheese -</h3>
+            <p class="menu-card-price">IDR 10K & 15K</p>
+          </div>
+
+          <div class="menu-card">
+            <img src="img/sosis.jpg" alt="Sosis Bakar" class="menu-card-img" />
+            <h3 class="menu-card-title">- Sosis Bakar -</h3>
+            <p class="menu-card-price">IDR 5k</p>
+          </div>
+
+          <div class="menu-card">
+            <img src="img/Matcha-Latte.jpg.webp" alt="Matcha Latte" class="menu-card-img" />
+            <h3 class="menu-card-title">- Matcha Latte -</h3>
+            <p class="menu-card-price">IDR 10K & 15K</p>
+          </div>
+
+          <div class="menu-card">
+            <img src="img/es teh.jpg" alt="Es Teh" class="menu-card-img" />
+            <h3 class="menu-card-title">- Es Teh -</h3>
+            <p class="menu-card-price">IDR 5K</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      feather.replace();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak - Dapur Umi Chiro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="index.html" class="navbar-logo">Dapur Umi <span>Chiro</span></a>
+      <div class="navbar-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">Tentang Kami</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Kontak</a>
+      </div>
+      <div class="navbar-extra">
+        <a href="#" id="search"><i data-feather="search"></i></a>
+        <a href="#" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+
+    <!-- Kontak -->
+    <section class="contact-page">
+      <!-- Header -->
+      <div class="contact-header">
+        <h1>KONTAK <span>KAMI</span></h1>
+        <p>
+          "Punya pertanyaan atau ingin pesan? Kami siap melayani dengan sepenuh
+          hati."
+        </p>
+      </div>
+
+      <hr class="contact-divider" />
+
+      <!-- 3 Kolom: Sosmed | Maps | Form -->
+      <div class="contact-grid">
+        <!-- Kolom 1: Sosial Media -->
+        <div class="contact-sosmed">
+          <a href="#" class="sosmed-item">
+            <div class="sosmed-icon"><i data-feather="youtube"></i></div>
+            <span>Youtube</span>
+          </a>
+          <a href="#" class="sosmed-item">
+            <div class="sosmed-icon"><i data-feather="facebook"></i></div>
+            <span>Facebook</span>
+          </a>
+          <a href="#" class="sosmed-item">
+            <div class="sosmed-icon"><i data-feather="music"></i></div>
+            <span>Tiktok</span>
+          </a>
+          <a
+            href="https://instagram.com/dapurumichiro"
+            target="_blank"
+            class="sosmed-item"
+          >
+            <div class="sosmed-icon"><i data-feather="instagram"></i></div>
+            <span>Instagram</span>
+          </a>
+        </div>
+
+        <!-- Kolom 2: Google Maps -->
+        <div class="contact-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!4v1779816089605!6m8!1m7!1sMHOiK8LD67atqy_SHkdcbg!2m2!1d-7.325215838541499!2d108.2427151553408!3f141.45!4f3.030000000000001!5f0.4000000000000002"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            height="300" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <!-- Kolom 3: Form -->
+        <div class="contact-form">
+          <input type="text" id="input-nama" placeholder="Nama" />
+          <input type="text" id="input-wa" placeholder="No. WhatsApp" />
+          <textarea id="input-pesan" rows="5" placeholder="Pesan"></textarea>
+          <button class="btn-kirim" onclick="kirimWA()">Kirim</button>
+        </div>
+      </div>
+
+      <hr class="contact-divider" />
+
+      <!-- Footer Info -->
+      <div class="contact-footer">
+        <div class="footer-item">
+          <h4>Alamat</h4>
+          <p>Jl. Contoh No. 123,<br />Kota Anda, Indonesia</p>
+        </div>
+        <div class="footer-item">
+          <h4>Jam Kerja</h4>
+          <p>Senin – Minggu: 09.00 – 21.00</p>
+        </div>
+        <div class="footer-item">
+          <h4>Email</h4>
+          <p>dapurumichiro@gmail.com</p>
+        </div>
+        <div class="footer-item">
+          <h4>Telepon</h4>
+          <p>+62 8xx-xxxx-xxxx</p>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      feather.replace();
+
+      function kirimWA() {
+        const nama = document.getElementById("input-nama").value;
+        const wa = document.getElementById("input-wa").value;
+        const pesan = document.getElementById("input-pesan").value;
+
+        const teks = `Halo Dapur Umi Chiro!%0ANama: ${nama}%0ANo WA: ${wa}%0APesan: ${pesan}`;
+        const nomorToko = "628xxxxxxxxxx"; // ganti nomor WA toko
+        window.open(`https://wa.me/${nomorToko}?text=${teks}`, "_blank");
+      }
+    </script>
+  </body>
+</html>
